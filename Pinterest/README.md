@@ -16,3 +16,6 @@ npm install @tailwindcss/vite
 added import tailwindcss from '@tailwindcss/vite'  and plugin tailwindcss() in vite config
 
 
+## Output Image
+
+![Pinterest Clone Output](./pinterest-clone-output.png)
